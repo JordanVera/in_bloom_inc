@@ -39,6 +39,7 @@ export const NAV_LINKS = [
   { label: 'Home', href: '/' },
   { label: 'About', href: '/about' },
   { label: 'Gallery', href: '/gallery' },
+  { label: 'Specialty', href: '/specialty' },
   { label: 'Testimonials', href: '/testimonials' },
   { label: 'Contact', href: '/contact' },
 ];
@@ -109,3 +110,19 @@ export const SERVICE_OFFERINGS = [
   'Seasonal & holiday arrangements',
   'Custom floral installations',
 ];
+
+export const SPECIALTY_CONTENT = {
+  title: 'Specialty by In Bloom',
+  intro:
+    'In addition to everyday arrangements, we specialize in large-scale floral installations, seasonal décor, and custom event styling—including bespoke Christmas decorating. From transforming spaces to bringing homes and businesses to life with one-of-a-kind designs, our team thrives on creative challenges. Whether it\u2019s a grand statement or a festive touch, every project is crafted with intention, artistry, and a love for the unexpected. While we do not currently offer floral arranging workshops,',
+  outro: ' for updates—we may have something in the works soon.',
+};
+
+export const SPECIALTY_IMAGES = [
+  { id: 1, src: '/specialty/specialty-01.jpg', alt: 'In Bloom specialty floral installation' },
+  { id: 2, src: '/specialty/specialty-02.jpg', alt: 'In Bloom seasonal décor and event styling' },
+  { id: 3, src: '/specialty/specialty-03.jpg', alt: 'In Bloom custom floral design' },
+  { id: 4, src: '/specialty/specialty-04.jpg', alt: 'In Bloom large-scale floral installation' },
+  { id: 5, src: '/specialty/specialty-05.jpg', alt: 'In Bloom bespoke event florals' },
+  { id: 6, src: '/specialty/specialty-06.jpg', alt: 'In Bloom specialty holiday decorating' },
+] as const;
