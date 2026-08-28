@@ -12,11 +12,11 @@ export default function Footer() {
           <div className="flex flex-col gap-4">
             <Link href="/" className="flex items-center gap-3">
               <Image
-                src="/logo.png"
+                src="/logo-main.png"
                 alt={COMPANY.name}
                 width={100}
                 height={226}
-                className="h-24 w-auto object-contain"
+                className="h-8 w-auto object-contain brightness-0 invert"
               />
             </Link>
             <p className="text-sm leading-relaxed max-w-xs">
