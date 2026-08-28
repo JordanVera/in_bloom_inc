@@ -41,6 +41,7 @@ export const NAV_LINKS = [
   { label: 'Gallery', href: '/gallery' },
   { label: 'Specialty', href: '/specialty' },
   { label: 'Testimonials', href: '/testimonials' },
+  { label: 'FAQs', href: '/faqs' },
   { label: 'Contact', href: '/contact' },
 ];
 
@@ -125,4 +126,66 @@ export const SPECIALTY_IMAGES = [
   { id: 4, src: '/specialty/specialty-04.jpg', alt: 'In Bloom large-scale floral installation' },
   { id: 5, src: '/specialty/specialty-05.jpg', alt: 'In Bloom bespoke event florals' },
   { id: 6, src: '/specialty/specialty-06.jpg', alt: 'In Bloom specialty holiday decorating' },
+] as const;
+
+export const FAQ_ITEMS = [
+  {
+    id: 'same-day-delivery',
+    question: 'Do you offer same-day delivery?',
+    answer:
+      'Yes! We typically offer same-day delivery for orders placed before 12 p.m. CST, but it is not a guarantee. The best way to get fresh flowers fast is to give us a call—we\u2019ll do our best to make it happen.',
+  },
+  {
+    id: 'shop-hours',
+    question: 'What are the shop hours?',
+    answer: 'We are open Monday - Friday from 9 a.m. to 5 p.m.',
+  },
+  {
+    id: 'weekend-delivery',
+    question: 'Does In Bloom offer weekend delivery?',
+    answer:
+      'Weekend delivery is available on Saturdays with advance notice. Please note that while our shop is closed for in-store orders on Saturdays, we are fully closed for both orders and deliveries on Sundays.',
+  },
+  {
+    id: 'delivery-areas',
+    question: 'What areas do you deliver to?',
+    answer:
+      'We deliver throughout Houston, but are limited by a 10 mile radius around the shop. Always call to confirm if delivery is available for your order. For deliveries outside of our standard range, reach out and we\u2019ll see what we can do.',
+  },
+  {
+    id: 'specific-flowers',
+    question: 'Can I request specific flowers in my order?',
+    answer:
+      'Absolutely. While we can\u2019t always guarantee specific blooms due to seasonality and availability, we\u2019ll do everything we can to accommodate your preferences or suggest beautiful alternatives.',
+  },
+  {
+    id: 'events-weddings',
+    question: 'Do you do flowers for events or weddings?',
+    answer:
+      'Yes! We love designing for weddings, parties, corporate events, and everything in between. Visit our Events page to view our gallery and to fill out our inquiry form.',
+  },
+  {
+    id: 'flower-longevity',
+    question: 'How long will my flowers last?',
+    answer:
+      'With proper care, most arrangements will stay fresh. Our suggested care tips include frequently changing the water and keeping arrangements away from air conditioning vents and direct sunlight.',
+  },
+  {
+    id: 'pickup',
+    question: 'Can I pick up my order instead of having it delivered?',
+    answer:
+      'Definitely. Just let us know when you place your order that you will be picking up.',
+  },
+  {
+    id: 'subscriptions',
+    question: 'Do you offer subscriptions or recurring deliveries?',
+    answer:
+      'We do! Weekly, bi-weekly, and monthly flower subscriptions are available for homes or businesses. Click the subscriptions tab for information.',
+  },
+  {
+    id: 'no-one-home',
+    question: 'What if no one is home during delivery?',
+    answer:
+      'If no one is available to receive the flowers, we will call you or the recipient for further instructions.',
+  },
 ] as const;
